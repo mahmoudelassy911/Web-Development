@@ -1,0 +1,16 @@
+{
+  "name": "lab8-mini-twitter-api",
+  "version": "1.0.0",
+  "description": "CSE343 Lab 8 - Mini-Twitter REST API with Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
